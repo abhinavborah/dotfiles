@@ -47,15 +47,10 @@ cursor-color = #fb4934
 cursor-text = #282828
 
 # Selection colors
-selected-text-background = #b16286
-selected-text-foreground = #282828
+selection-background = #b16286
+selection-foreground = #282828
 
-# Scrollbar colors
-scrollbar-color = #7c6f64
 
-# Search highlight colors
-search-box-no-match = #cc241d
-search-box-match = #fabd2f
 
 # Font configuration (optional - Ghostty has good defaults)
 # Uncomment and modify to your preference:
